@@ -4,6 +4,12 @@ BankCore is a C++17 console-based banking simulation developed as an extension o
 
 > **Educational project only.** This is not production banking software. It does not connect to a bank, process real money, or implement production-grade authentication, encryption, audit controls, or regulatory safeguards. Do not enter real personal or financial information.
 
+## Project Background
+
+BankCore originated as a group academic project developed for the Object-Oriented Programming (OOP) course at MNS University of Agriculture, Multan.
+
+The original project was presented to the course instructor on 20 May 2026. It was subsequently used as the foundation for an extended version, incorporating improvements in code architecture, functionality, maintainability, and software design.
+
 ## Features
 
 - Create Savings and Checking accounts with automatically generated account numbers.
